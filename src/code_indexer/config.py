@@ -10,7 +10,7 @@ import os
 from dataclasses import dataclass, field
 
 _DEFAULTS: dict[str, str] = {
-    "ollama_url": "http://192.168.1.103:11434",
+    "ollama_url": "http://127.0.0.1:11434",
     "qdrant_url": "http://192.168.1.105:6333",
     "embed_model": "qwen3-embedding:8b",
     "index_root": "~/.code-indexer",
